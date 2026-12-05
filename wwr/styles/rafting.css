@@ -276,13 +276,17 @@ footer p {
 }
 
 .page-link a {
-    background-color: yellowgreen;
-    text-decoration: none;
-    color: black;
-    padding: 8px;
-    border-radius: 8px;
-    font-weight: 600;
     display: inline-block;
+    margin: 1rem;
+    background-color: var(--primary-color);
+    color: white;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    padding: 8px;
+    text-decoration: none;
+    border: 2px outset grey;
+    border-radius: 3px;    
 }
 
 .page-link img {
